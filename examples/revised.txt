@@ -1,0 +1,1 @@
+We evaluated the method on 3 datasets. It achieved an accuracy of 95.0%, compared with 93.0% for the baseline [1]. These results do not establish clinical validity.
